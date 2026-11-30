@@ -3476,6 +3476,10 @@
         <use-date>
             <not-before>20260812</not-before>
         </use-date>
+        <use-age>
+            <not-before-month>599</not-before-month>
+            <not-after-month>1440</not-after-month>
+        </use-age>
         <concept-type>vaccine</concept-type>
     </code>
     <code>
@@ -3877,6 +3881,10 @@
         <use-date>
             <not-before>20260409</not-before>
         </use-date>
+        <use-age>
+            <not-before-month>779</not-before-month>
+            <not-after-month>1440</not-after-month>
+        </use-age>
         <concept-type>vaccine</concept-type>
     </code>
     <code>
@@ -5257,7 +5265,7 @@
             <not-before>20240711</not-before>
         </use-date>
         <use-age>
-            <not-before-month>215</not-before-month>
+            <not-before-month>23</not-before-month>
             <not-after-month>1440</not-after-month>
         </use-age>
         <concept-type>vaccine</concept-type>
