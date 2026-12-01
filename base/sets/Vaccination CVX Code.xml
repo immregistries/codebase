@@ -4702,7 +4702,7 @@
             <not-before>20200527</not-before>
         </use-date>
         <use-age>
-            <not-before-month>24</not-before-month>
+            <not-before-month>1</not-before-month>
             <not-after-month>1440</not-after-month>
         </use-age>
         <concept-type>vaccine</concept-type>
@@ -6900,7 +6900,11 @@
         <use-date>
             <not-after>20250502</not-after>
         </use-date>
-        <concept-type>vaccine</concept-type>
+        <use-age>
+            <not-before-month>0</not-before-month>
+            <not-after-month>1440</not-after-month>
+        </use-age>
+        <concept-type>unspecified</concept-type>
     </code>
     <code>
         <value>79</value>
